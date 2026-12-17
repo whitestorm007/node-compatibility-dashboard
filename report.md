@@ -1,6 +1,6 @@
 # Node.js Nightly Compatibility Report
 
-**Last Run:** 2026-12-16T13:33:31.993893 UTC
+**Last Run:** 2026-12-17T08:12:47.891383 UTC
 
 **Summary:** 95 / 95 testable libraries (100.00%) are compatible.
 
